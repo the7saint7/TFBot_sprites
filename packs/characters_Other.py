@@ -20,7 +20,7 @@ TF_CHARACTERS = [
         "type": "hybrid",
         "avatar_path": "avatars/catrina.png",
         "folder": "catrina",
-        "message": "triggers one of {BOT_NAME}'s weirder pranksâ€”a charm meant for 'feline agility training.' A puff of magic later, their balance is flawless, ears twitch at every sound, and they can't shake the urge to chase anything that moves."
+        "message": "triggers one of {BOT_NAME}'s weirder pranks—a charm meant for 'feline agility training.' A puff of magic later, their balance is flawless, ears twitch at every sound, and they can't shake the urge to chase anything that moves."
     },
     
     {

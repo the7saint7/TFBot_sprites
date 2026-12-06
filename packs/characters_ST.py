@@ -147,7 +147,7 @@ TF_CHARACTERS = [
         "nicknames": [],
         "avatar_path": "avatars/carrie.png",
         "folder": "carrie",
-        "message": "finds a strange mirror note that {BOT_NAME} left behind and can't resist reading it. A warm pulse rolls through them, leaving a sharp, magnetic confidence behindâ€”Carrie's charm sticking like perfume.",
+        "message": "finds a strange mirror note that {BOT_NAME} left behind and can't resist reading it. A warm pulse rolls through them, leaving a sharp, magnetic confidence behind—Carrie's charm sticking like perfume.",
     },
 
     {
@@ -273,7 +273,7 @@ TF_CHARACTERS = [
         "nicknames": [],
         "avatar_path": "avatars/donna.png",
         "folder": "donna",
-        "message": "brushes a stack of â€˜urgent' forms and sets off a neat little glow. Their outfit pulls sharp and office-clean, their face settles into quiet control, and their brain starts sorting problems like everyone else is already late.",
+        "message": "brushes a stack of ‘urgent' forms and sets off a neat little glow. Their outfit pulls sharp and office-clean, their face settles into quiet control, and their brain starts sorting problems like everyone else is already late.",
     },
 
     {
@@ -329,7 +329,7 @@ TF_CHARACTERS = [
         "nicknames": [],
         "avatar_path": "avatars/ericgb.png",
         "folder": "ericGB",
-        "message": " touched the silver crest {BOT_NAME} shouldn't even have left behind, and the world ripples around them. Their body softens, curves blooming where none were before, their hair grows long as their clothes shift to fit their new body. A teasing echo of {BOT_NAME}'s laughter lingers in their head as a wave of calm obedience settles in. Somehow, serving feelsâ€¦ rightâ€”like this was the prank all along.",
+        "message": " touched the silver crest {BOT_NAME} shouldn't even have left behind, and the world ripples around them. Their body softens, curves blooming where none were before, their hair grows long as their clothes shift to fit their new body. A teasing echo of {BOT_NAME}'s laughter lingers in their head as a wave of calm obedience settles in. Somehow, serving feels… right—like this was the prank all along.",
     },
 
     {
@@ -371,7 +371,7 @@ TF_CHARACTERS = [
         "nicknames": [],
         "avatar_path": "avatars/sayaka_frog.png",
         "folder": "sayaka_frog",
-        "message": " steps on green paste and a flash of magic surrounds them. A sudden chill runs through their veins as their skin turns slick and green. Their arms and legs shrink, folding tight beneath them, and the world around them grows impossibly huge. Their clothes vanish in a puff of magic, replaced by a single startled croak. {BOT_NAME}'s laughter echoes somewhere aboveâ€”'Ribbit for me, cutie.'",
+        "message": " steps on green paste and a flash of magic surrounds them. A sudden chill runs through their veins as their skin turns slick and green. Their arms and legs shrink, folding tight beneath them, and the world around them grows impossibly huge. Their clothes vanish in a puff of magic, replaced by a single startled croak. {BOT_NAME}'s laughter echoes somewhere above—'Ribbit for me, cutie.'",
     },
 
     {
@@ -413,7 +413,7 @@ TF_CHARACTERS = [
         "nicknames": [],
         "avatar_path": "avatars/grace.png",
         "folder": "grace",
-        "message": "leans against the infirmary desk and sets off a faint glow in the paperwork pile. Their expression sinks into that â€˜I've seen worse' look, and their first instinct is to tell everyone to sit down and stop being dramatic.",
+        "message": "leans against the infirmary desk and sets off a faint glow in the paperwork pile. Their expression sinks into that ‘I've seen worse' look, and their first instinct is to tell everyone to sit down and stop being dramatic.",
     },
 
     {
@@ -441,7 +441,7 @@ TF_CHARACTERS = [
         "nicknames": [],
         "avatar_path": "avatars/gwen.png",
         "folder": "gwen",
-        "message": "tries on a bracelet from the rack, not noticing the tiny rune worked into the tag, and a soft flash runs along their arms. Their look turns sharp retail-cute, and their patience drops to â€˜customer service minimum' right away.",
+        "message": "tries on a bracelet from the rack, not noticing the tiny rune worked into the tag, and a soft flash runs along their arms. Their look turns sharp retail-cute, and their patience drops to ‘customer service minimum' right away.",
     },
 
     {
@@ -567,7 +567,7 @@ TF_CHARACTERS = [
         "nicknames": [],
         "avatar_path": "avatars/johngb.png",
         "folder": "johnGB",
-        "message": "steps right into one of {BOT_NAME}'s trapsâ€”a flash of violet light ripples through them, and their grin tilts sly as a new kind of mischief bubbles under the surface. They blink, confused, but the voice that escapes is smoother than before.",
+        "message": "steps right into one of {BOT_NAME}'s traps—a flash of violet light ripples through them, and their grin tilts sly as a new kind of mischief bubbles under the surface. They blink, confused, but the voice that escapes is smoother than before.",
     },
 
     {
@@ -581,7 +581,7 @@ TF_CHARACTERS = [
         "nicknames": ["Kat"],
         "avatar_path": "avatars/katrina.png",
         "folder": "katrina",
-        "message": "pokes a glowing doodle on a locker without thinking, and a rush of heat runs up their spine until they're loose in the shoulders and already grinning. That playful, â€˜let's stir it a little' mood settles in before they can stop it.",
+        "message": "pokes a glowing doodle on a locker without thinking, and a rush of heat runs up their spine until they're loose in the shoulders and already grinning. That playful, ‘let's stir it a little' mood settles in before they can stop it.",
     },
 
     {
@@ -623,7 +623,7 @@ TF_CHARACTERS = [
         "nicknames": [],
         "avatar_path": "avatars/kiyoshi.png",
         "folder": "kiyoshi",
-        "message": "grabs a USB stick labeled â€˜classified' in marker, and the thing actually hums. A rush of paranoid excitement fires through them, and suddenly every hallway shadow feels like proof of the conspiracy they've been talking about for years.",
+        "message": "grabs a USB stick labeled ‘classified' in marker, and the thing actually hums. A rush of paranoid excitement fires through them, and suddenly every hallway shadow feels like proof of the conspiracy they've been talking about for years.",
     },
 
     {
@@ -833,7 +833,7 @@ TF_CHARACTERS = [
         "nicknames": [],
         "avatar_path": "avatars/patty.png",
         "folder": "patty",
-        "message": "slides a finger across a tarot card with a glowing edge, and a slow grin forms before they realize it. Their movements go smooth and suggestive, and their thoughts pick up that smug little â€˜I already know how this ends' vibe.",
+        "message": "slides a finger across a tarot card with a glowing edge, and a slow grin forms before they realize it. Their movements go smooth and suggestive, and their thoughts pick up that smug little ‘I already know how this ends' vibe.",
     },
 
     {
@@ -917,7 +917,7 @@ TF_CHARACTERS = [
         "nicknames": [],
         "avatar_path": "avatars/rudy.png",
         "folder": "rudy",
-        "message": "sniffs a strange glowing tennis ball {BOT_NAME} left in the yard, and the air pops with magic. A quick shimmer runs through them, tail wag slowing as awareness clicks onâ€”they're still loyal, still curious, but now definitely understand every sarcastic thing humans say.",
+        "message": "sniffs a strange glowing tennis ball {BOT_NAME} left in the yard, and the air pops with magic. A quick shimmer runs through them, tail wag slowing as awareness clicks on—they're still loyal, still curious, but now definitely understand every sarcastic thing humans say.",
     },
 
     {

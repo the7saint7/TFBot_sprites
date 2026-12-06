@@ -15,7 +15,7 @@ TF_CHARACTERS = [
     {
         "name": "AbbyCornelia (Social Experiment)",
         "folder": "SE_abby_cornelia",
-        "message": "feels a sudden shift as {BOT_NAME}'s experiment activates, Abby's head detaching from its original body in a flash of light. When the world stops spinning, Abby's head has landed on Cornelia's bodyâ€”a surreal combination that leaves them questioning which parts of themselves are truly theirs."
+        "message": "feels a sudden shift as {BOT_NAME}'s experiment activates, Abby's head detaching from its original body in a flash of light. When the world stops spinning, Abby's head has landed on Cornelia's body—a surreal combination that leaves them questioning which parts of themselves are truly theirs."
     },
 
     {
@@ -27,7 +27,7 @@ TF_CHARACTERS = [
     {
         "name": "AlexBouncer (Social Experiment)",
         "folder": "SE_alex_bouncer",
-        "message": "picks up a strange remote that {BOT_NAME} left behind, and when they press a button, Alex's head detaches and floats over to Bouncer's body. The connection is seamless but wrongâ€”Alex's head sitting on Bouncer's shoulders, creating a person that shouldn't exist."
+        "message": "picks up a strange remote that {BOT_NAME} left behind, and when they press a button, Alex's head detaches and floats over to Bouncer's body. The connection is seamless but wrong—Alex's head sitting on Bouncer's shoulders, creating a person that shouldn't exist."
     },
 
     {
@@ -45,37 +45,37 @@ TF_CHARACTERS = [
     {
         "name": "BradKiyoshi (Social Experiment)",
         "folder": "SE_brad_kiyoshi",
-        "message": "picks up a strange remote that {BOT_NAME} left behind, and when they press a button, Brad's head detaches and floats over to Kiyoshi's body. The connection is seamless but wrongâ€”Brad's head sitting on Kiyoshi's shoulders, creating a person that shouldn't exist."
+        "message": "picks up a strange remote that {BOT_NAME} left behind, and when they press a button, Brad's head detaches and floats over to Kiyoshi's body. The connection is seamless but wrong—Brad's head sitting on Kiyoshi's shoulders, creating a person that shouldn't exist."
     },
 
     {
         "name": "Carrie (Social Experiment)",
         "folder": "SE_carrieuniform",
-        "message": "materializes after {BOT_NAME}'s device activates, their form solidifying from the experimental energy. They have no past to remember, no history to claimâ€”just the present moment and the knowledge that they're something new."
+        "message": "materializes after {BOT_NAME}'s device activates, their form solidifying from the experimental energy. They have no past to remember, no history to claim—just the present moment and the knowledge that they're something new."
     },
 
     {
         "name": "CarrieJack (Social Experiment)",
         "folder": "SE_carrie_jack",
-        "message": "stumbles into {BOT_NAME}'s latest experimentâ€”a head-swapping device that separates heads from bodies. When the light fades, Carrie's head is sitting on Jack's body. Every movement feels wrong, every reflection a reminder of the mix-upâ€”Carrie's face, Jack's form."
+        "message": "stumbles into {BOT_NAME}'s latest experiment—a head-swapping device that separates heads from bodies. When the light fades, Carrie's head is sitting on Jack's body. Every movement feels wrong, every reflection a reminder of the mix-up—Carrie's face, Jack's form."
     },
 
     {
         "name": "ClausMichelle (Social Experiment)",
         "folder": "SE_claus_michelle",
-        "message": "stumbles into {BOT_NAME}'s latest experimentâ€”a head-swapping device that separates heads from bodies. When the light fades, Claus's head is sitting on Michelle's body. Every movement feels wrong, every reflection a reminder of the mix-upâ€”Claus's face, Michelle's form."
+        "message": "stumbles into {BOT_NAME}'s latest experiment—a head-swapping device that separates heads from bodies. When the light fades, Claus's head is sitting on Michelle's body. Every movement feels wrong, every reflection a reminder of the mix-up—Claus's face, Michelle's form."
     },
 
     {
         "name": "ConnieKyoko (Social Experiment)",
         "folder": "SE_connie_kyoko",
-        "message": "feels a sudden shift as {BOT_NAME}'s experiment activates, Connie's head detaching from its original body in a flash of light. When the world stops spinning, Connie's head has landed on Kyoko's bodyâ€”a surreal combination that leaves them questioning which parts of themselves are truly theirs."
+        "message": "feels a sudden shift as {BOT_NAME}'s experiment activates, Connie's head detaching from its original body in a flash of light. When the world stops spinning, Connie's head has landed on Kyoko's body—a surreal combination that leaves them questioning which parts of themselves are truly theirs."
     },
 
     {
         "name": "CorneliaAbby (Social Experiment)",
         "folder": "SE_cornelia_abby",
-        "message": "stumbles into {BOT_NAME}'s latest experimentâ€”a head-swapping device that separates heads from bodies. When the light fades, Cornelia's head is sitting on Abby's body. Every movement feels wrong, every reflection a reminder of the mix-upâ€”Cornelia's face, Abby's form."
+        "message": "stumbles into {BOT_NAME}'s latest experiment—a head-swapping device that separates heads from bodies. When the light fades, Cornelia's head is sitting on Abby's body. Every movement feels wrong, every reflection a reminder of the mix-up—Cornelia's face, Abby's form."
     },
 
     {
@@ -87,7 +87,7 @@ TF_CHARACTERS = [
     {
         "name": "EricMaria (Social Experiment)",
         "folder": "SE_eric_maria",
-        "message": "stumbles into {BOT_NAME}'s latest experimentâ€”a head-swapping device that separates heads from bodies. When the light fades, Eric's head is sitting on Maria's body. Every movement feels wrong, every reflection a reminder of the mix-upâ€”Eric's face, Maria's form."
+        "message": "stumbles into {BOT_NAME}'s latest experiment—a head-swapping device that separates heads from bodies. When the light fades, Eric's head is sitting on Maria's body. Every movement feels wrong, every reflection a reminder of the mix-up—Eric's face, Maria's form."
     },
 
     {
@@ -105,19 +105,19 @@ TF_CHARACTERS = [
     {
         "name": "IreneLaura (Social Experiment)",
         "folder": "SE_irene_laura",
-        "message": "stumbles into {BOT_NAME}'s latest experimentâ€”a head-swapping device that separates heads from bodies. When the light fades, Irene's head is sitting on Laura's body. Every movement feels wrong, every reflection a reminder of the mix-upâ€”Irene's face, Laura's form."
+        "message": "stumbles into {BOT_NAME}'s latest experiment—a head-swapping device that separates heads from bodies. When the light fades, Irene's head is sitting on Laura's body. Every movement feels wrong, every reflection a reminder of the mix-up—Irene's face, Laura's form."
     },
 
     {
         "name": "IsabelleMaurice (Social Experiment)",
         "folder": "SE_isabelle_maurice",
-        "message": "feels a sudden shift as {BOT_NAME}'s experiment activates, Isabelle's head detaching from its original body in a flash of light. When the world stops spinning, Isabelle's head has landed on Maurice's bodyâ€”a surreal combination that leaves them questioning which parts of themselves are truly theirs."
+        "message": "feels a sudden shift as {BOT_NAME}'s experiment activates, Isabelle's head detaching from its original body in a flash of light. When the world stops spinning, Isabelle's head has landed on Maurice's body—a surreal combination that leaves them questioning which parts of themselves are truly theirs."
     },
 
     {
         "name": "JackCarrie (Social Experiment)",
         "folder": "SE_jack_carrie",
-        "message": "witnesses {BOT_NAME}'s device split Jack and Carrie apart, heads and bodies floating separately. Before they can react, Jack's head lands on Carrie's body, and suddenly they're seeing the world through this mismatched combinationâ€”Jack's head, Carrie's body."
+        "message": "witnesses {BOT_NAME}'s device split Jack and Carrie apart, heads and bodies floating separately. Before they can react, Jack's head lands on Carrie's body, and suddenly they're seeing the world through this mismatched combination—Jack's head, Carrie's body."
     },
 
     {
@@ -129,13 +129,13 @@ TF_CHARACTERS = [
     {
         "name": "John-GB2 (Social Experiment)",
         "folder": "SE_johnGB2",
-        "message": "emerges from {BOT_NAME}'s latest creationâ€”a person with no clear origin, their history a blank slate. They exist now, in this moment, created by chance and circumstance, ready to discover who they'll become."
+        "message": "emerges from {BOT_NAME}'s latest creation—a person with no clear origin, their history a blank slate. They exist now, in this moment, created by chance and circumstance, ready to discover who they'll become."
     },
 
     {
         "name": "JohnKatrina (Social Experiment)",
         "folder": "SE_john_katrina",
-        "message": "feels a sudden shift as {BOT_NAME}'s experiment activates, John's head detaching from its original body in a flash of light. When the world stops spinning, John's head has landed on Katrina's bodyâ€”a surreal combination that leaves them questioning which parts of themselves are truly theirs."
+        "message": "feels a sudden shift as {BOT_NAME}'s experiment activates, John's head detaching from its original body in a flash of light. When the world stops spinning, John's head has landed on Katrina's body—a surreal combination that leaves them questioning which parts of themselves are truly theirs."
     },
 
     {
@@ -153,37 +153,37 @@ TF_CHARACTERS = [
     {
         "name": "Katsumi (Social Experiment)",
         "folder": "SE_katsumi",
-        "message": "emerges from {BOT_NAME}'s latest creationâ€”a person with no clear origin, their history a blank slate. They exist now, in this moment, created by chance and circumstance, ready to discover who they'll become."
+        "message": "emerges from {BOT_NAME}'s latest creation—a person with no clear origin, their history a blank slate. They exist now, in this moment, created by chance and circumstance, ready to discover who they'll become."
     },
 
     {
         "name": "Kazuto (Social Experiment)",
         "folder": "SE_kazuto",
-        "message": "materializes after {BOT_NAME}'s device activates, their form solidifying from the experimental energy. They have no past to remember, no history to claimâ€”just the present moment and the knowledge that they're something new."
+        "message": "materializes after {BOT_NAME}'s device activates, their form solidifying from the experimental energy. They have no past to remember, no history to claim—just the present moment and the knowledge that they're something new."
     },
 
     {
         "name": "Kirika (Social Experiment)",
         "folder": "SE_kirika",
-        "message": "emerges from {BOT_NAME}'s latest creationâ€”a person with no clear origin, their history a blank slate. They exist now, in this moment, created by chance and circumstance, ready to discover who they'll become."
+        "message": "emerges from {BOT_NAME}'s latest creation—a person with no clear origin, their history a blank slate. They exist now, in this moment, created by chance and circumstance, ready to discover who they'll become."
     },
 
     {
         "name": "Kisaragi (Social Experiment)",
         "folder": "SE_kisaragi",
-        "message": "emerges from {BOT_NAME}'s latest creationâ€”a person with no clear origin, their history a blank slate. They exist now, in this moment, created by chance and circumstance, ready to discover who they'll become."
+        "message": "emerges from {BOT_NAME}'s latest creation—a person with no clear origin, their history a blank slate. They exist now, in this moment, created by chance and circumstance, ready to discover who they'll become."
     },
 
     {
         "name": "KiyoshiBrad (Social Experiment)",
         "folder": "SE_kiyoshi_brad",
-        "message": "wakes up with a strange disorientation, their reflection showing Kiyoshi's face on Brad's body. {BOT_NAME}'s device must have separated Kiyoshi's head and Brad's body, then recombined themâ€”Kiyoshi's head sitting on Brad's shoulders, creating a confusing mix of identities that feels both familiar and alien."
+        "message": "wakes up with a strange disorientation, their reflection showing Kiyoshi's face on Brad's body. {BOT_NAME}'s device must have separated Kiyoshi's head and Brad's body, then recombined them—Kiyoshi's head sitting on Brad's shoulders, creating a confusing mix of identities that feels both familiar and alien."
     },
 
     {
         "name": "KyokoConnie (Social Experiment)",
         "folder": "SE_kyoko_connie",
-        "message": "witnesses {BOT_NAME}'s device split Kyoko and Connie apart, heads and bodies floating separately. Before they can react, Kyoko's head lands on Connie's body, and suddenly they're seeing the world through this mismatched combinationâ€”Kyoko's head, Connie's body."
+        "message": "witnesses {BOT_NAME}'s device split Kyoko and Connie apart, heads and bodies floating separately. Before they can react, Kyoko's head lands on Connie's body, and suddenly they're seeing the world through this mismatched combination—Kyoko's head, Connie's body."
     },
 
     {
@@ -195,7 +195,7 @@ TF_CHARACTERS = [
     {
         "name": "LeonaEmily (Social Experiment)",
         "folder": "SE_leona_emily",
-        "message": "feels a sudden shift as {BOT_NAME}'s experiment activates, Leona's head detaching from its original body in a flash of light. When the world stops spinning, Leona's head has landed on Emily's bodyâ€”a surreal combination that leaves them questioning which parts of themselves are truly theirs."
+        "message": "feels a sudden shift as {BOT_NAME}'s experiment activates, Leona's head detaching from its original body in a flash of light. When the world stops spinning, Leona's head has landed on Emily's body—a surreal combination that leaves them questioning which parts of themselves are truly theirs."
     },
 
     {
@@ -207,13 +207,13 @@ TF_CHARACTERS = [
     {
         "name": "Marissa (Social Experiment)",
         "folder": "SE_marissa",
-        "message": "emerges from {BOT_NAME}'s latest creationâ€”a person with no clear origin, their history a blank slate. They exist now, in this moment, created by chance and circumstance, ready to discover who they'll become."
+        "message": "emerges from {BOT_NAME}'s latest creation—a person with no clear origin, their history a blank slate. They exist now, in this moment, created by chance and circumstance, ready to discover who they'll become."
     },
 
     {
         "name": "MauriceIsabelle (Social Experiment)",
         "folder": "SE_maurice_isabelle",
-        "message": "witnesses {BOT_NAME}'s device split Maurice and Isabelle apart, heads and bodies floating separately. Before they can react, Maurice's head lands on Isabelle's body, and suddenly they're seeing the world through this mismatched combinationâ€”Maurice's head, Isabelle's body."
+        "message": "witnesses {BOT_NAME}'s device split Maurice and Isabelle apart, heads and bodies floating separately. Before they can react, Maurice's head lands on Isabelle's body, and suddenly they're seeing the world through this mismatched combination—Maurice's head, Isabelle's body."
     },
 
     {
@@ -225,13 +225,13 @@ TF_CHARACTERS = [
     {
         "name": "MichelleClaus (Social Experiment)",
         "folder": "SE_michelle_claus",
-        "message": "witnesses {BOT_NAME}'s device split Michelle and Claus apart, heads and bodies floating separately. Before they can react, Michelle's head lands on Claus's body, and suddenly they're seeing the world through this mismatched combinationâ€”Michelle's head, Claus's body."
+        "message": "witnesses {BOT_NAME}'s device split Michelle and Claus apart, heads and bodies floating separately. Before they can react, Michelle's head lands on Claus's body, and suddenly they're seeing the world through this mismatched combination—Michelle's head, Claus's body."
     },
 
     {
         "name": "MinaSayaka (Social Experiment)",
         "folder": "SE_mina_sayaka",
-        "message": "wakes up with a strange disorientation, their reflection showing Mina's face on Sayaka's body. {BOT_NAME}'s device must have separated Mina's head and Sayaka's body, then recombined themâ€”Mina's head sitting on Sayaka's shoulders, creating a confusing mix of identities that feels both familiar and alien."
+        "message": "wakes up with a strange disorientation, their reflection showing Mina's face on Sayaka's body. {BOT_NAME}'s device must have separated Mina's head and Sayaka's body, then recombined them—Mina's head sitting on Sayaka's shoulders, creating a confusing mix of identities that feels both familiar and alien."
     },
 
     {
@@ -249,7 +249,7 @@ TF_CHARACTERS = [
     {
         "name": "Paige (Social Experiment)",
         "folder": "SE_paige",
-        "message": "materializes after {BOT_NAME}'s device activates, their form solidifying from the experimental energy. They have no past to remember, no history to claimâ€”just the present moment and the knowledge that they're something new."
+        "message": "materializes after {BOT_NAME}'s device activates, their form solidifying from the experimental energy. They have no past to remember, no history to claim—just the present moment and the knowledge that they're something new."
     },
 
     {
@@ -279,7 +279,7 @@ TF_CHARACTERS = [
     {
         "name": "Saeko (Social Experiment)",
         "folder": "SE_saeko",
-        "message": "materializes after {BOT_NAME}'s device activates, their form solidifying from the experimental energy. They have no past to remember, no history to claimâ€”just the present moment and the knowledge that they're something new."
+        "message": "materializes after {BOT_NAME}'s device activates, their form solidifying from the experimental energy. They have no past to remember, no history to claim—just the present moment and the knowledge that they're something new."
     },
 
     {
@@ -291,13 +291,13 @@ TF_CHARACTERS = [
     {
         "name": "SayakaAbby (Social Experiment)",
         "folder": "SE_sayaka_abby",
-        "message": "witnesses {BOT_NAME}'s device split Sayaka and Abby apart, heads and bodies floating separately. Before they can react, Sayaka's head lands on Abby's body, and suddenly they're seeing the world through this mismatched combinationâ€”Sayaka's head, Abby's body."
+        "message": "witnesses {BOT_NAME}'s device split Sayaka and Abby apart, heads and bodies floating separately. Before they can react, Sayaka's head lands on Abby's body, and suddenly they're seeing the world through this mismatched combination—Sayaka's head, Abby's body."
     },
 
     {
         "name": "SayakaMina (Social Experiment)",
         "folder": "SE_sayaka_mina",
-        "message": "feels a sudden shift as {BOT_NAME}'s experiment activates, Sayaka's head detaching from its original body in a flash of light. When the world stops spinning, Sayaka's head has landed on Mina's bodyâ€”a surreal combination that leaves them questioning which parts of themselves are truly theirs."
+        "message": "feels a sudden shift as {BOT_NAME}'s experiment activates, Sayaka's head detaching from its original body in a flash of light. When the world stops spinning, Sayaka's head has landed on Mina's body—a surreal combination that leaves them questioning which parts of themselves are truly theirs."
     },
 
     {
@@ -333,13 +333,13 @@ TF_CHARACTERS = [
     {
         "name": "YuunaAmy (Social Experiment)",
         "folder": "SE_yuuna_amy",
-        "message": "picks up a strange remote that {BOT_NAME} left behind, and when they press a button, Yuuna's head detaches and floats over to Amy's body. The connection is seamless but wrongâ€”Yuuna's head sitting on Amy's shoulders, creating a person that shouldn't exist."
+        "message": "picks up a strange remote that {BOT_NAME} left behind, and when they press a button, Yuuna's head detaches and floats over to Amy's body. The connection is seamless but wrong—Yuuna's head sitting on Amy's shoulders, creating a person that shouldn't exist."
     },
 
     {
         "name": "ZoeyTori (Social Experiment)",
         "folder": "SE_zoey_tori",
-        "message": "stumbles into {BOT_NAME}'s latest experimentâ€”a head-swapping device that separates heads from bodies. When the light fades, Zoey's head is sitting on Tori's body. Every movement feels wrong, every reflection a reminder of the mix-upâ€”Zoey's face, Tori's form."
+        "message": "stumbles into {BOT_NAME}'s latest experiment—a head-swapping device that separates heads from bodies. When the light fades, Zoey's head is sitting on Tori's body. Every movement feels wrong, every reflection a reminder of the mix-up—Zoey's face, Tori's form."
     },
 
 
