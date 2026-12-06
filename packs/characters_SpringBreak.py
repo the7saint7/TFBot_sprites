@@ -37,21 +37,21 @@ TF_CHARACTERS = [
         "name": "Ririsa (SpringBreak)",
         "avatar_path": "avatars/ririsa.webp",
         "folder": "ririsa",
-        "message": "snaps a stubborn hairclip that {BOT_NAME} primed, and a tiny spark runs along their scalp. Lines go crisp, posture precise, and their voice sharpens into cool, organized biteâ€”half sass, half 'don't waste my time.'"
+        "message": "snaps a stubborn hairclip that {BOT_NAME} primed, and a tiny spark runs along their scalp. Lines go crisp, posture precise, and their voice sharpens into cool, organized bite—half sass, half 'don't waste my time.'"
     },
 
     {
         "name": "Youko (SpringBreak)",
         "avatar_path": "avatars/youko.webp",
         "folder": "youko",
-        "message": "thumbs the rhinestone phone charm {BOT_NAME} hexed, and a warm buzz pours through them. Hair falls glossy, jewelry seems to gleam hotter, and their mood tilts queen-beeâ€”casual, flirty, and absolutely sure the room will orbit."
+        "message": "thumbs the rhinestone phone charm {BOT_NAME} hexed, and a warm buzz pours through them. Hair falls glossy, jewelry seems to gleam hotter, and their mood tilts queen-bee—casual, flirty, and absolutely sure the room will orbit."
     },
 
     {
         "name": "YuiBimbo (SpringBreak)",
         "avatar_path": "avatars/yuiBimbo.png",
         "folder": "yuiBimbo",
-        "message": "pops open a compact with a pink kiss-rune, and a sweet shimmer rolls down their cheeks. Their giggle hangs bright, their pose goes playful, and they canâ€™t help batting lashes like teasing is a love language."
+        "message": "pops open a compact with a pink kiss-rune, and a sweet shimmer rolls down their cheeks. Their giggle hangs bright, their pose goes playful, and they can’t help batting lashes like teasing is a love language."
     },
 
 
