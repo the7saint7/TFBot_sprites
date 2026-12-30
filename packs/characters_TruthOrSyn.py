@@ -269,7 +269,7 @@ TF_CHARACTERS = [
     },
 
     {
-        "name": "Line (Truth or Syn)",
+        "name": "Spica (Truth or Syn)",
         "folder": "spica"
     },
 

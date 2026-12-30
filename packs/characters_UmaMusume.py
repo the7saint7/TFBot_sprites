@@ -33,7 +33,7 @@ TF_CHARACTERS = [
     {
         "name": "Agnes-Tachyon (Uma Musume)",
         "folder": "UMA_atach",
-        "message": "Insert messege here."
+        "message": "sips from a glowing test tube that {BOT_NAME} left uncorked, and wild curiosity fizzes through their veins. Their sleeves suddenly feel too long, their grin turns a little unhinged, and they understand what it means to chase the limits of speed—every race an experiment, every bystander a potential test subject."
     },
 
     {
@@ -51,7 +51,7 @@ TF_CHARACTERS = [
     {
         "name": "Air-Shakur (Uma Musume)",
         "folder": "UMA_ash",
-        "message": "Insert messege here."
+        "message": "opens a laptop that {BOT_NAME} left running, and endless columns of race data scroll across their eyes. Their stare turns sharp, their patience for nonsense vanishes, and they start seeing the track as pure numbers—running with the cold, rebellious logic of someone determined to prove the calculations wrong."
     },
 
     {
@@ -61,15 +61,9 @@ TF_CHARACTERS = [
     },
 
     {
-        "name": "Asahi-Rising (Uma Musume)",
+        "name": "Aston-Machan (Uma Musume)",
         "folder": "UMA_asm",
         "message": "grabs a sunrise-colored ribbon that {BOT_NAME} left behind, and warmth spreads through them like dawn breaking. Their energy surges with new beginnings, their optimism becomes infectious, and they feel unstoppable—like every race is a fresh start, every finish line a new horizon to chase."
-    },
-
-    {
-        "name": "Asahikawa (Uma Musume)",
-        "folder": "UMA_ash",
-        "message": "touches a cold, crystalline object that {BOT_NAME} left behind, and a refreshing chill runs through them. Their mind clears, their focus sharpens, and they suddenly understand the beauty of running in crisp morning air—every breath invigorating, every step clean and purposeful."
     },
 
     {
@@ -87,18 +81,12 @@ TF_CHARACTERS = [
     {
         "name": "Biko-Pegasus (Uma Musume)",
         "folder": "UMA_bikop",
-        "message": "Insert messege here."
-    },
-
-    {
-        "name": "Biko-Pegasus (Uma Musume)",
-        "folder": "UMA_bikop",
-        "message": "finds a biwa string that {BOT_NAME} left behind, and musical precision flows through them. Their movements become rhythmic and calculated, their mind analytical, and they understand what it means to be Hayahide—running with the methodical, intelligent energy of someone who studies every detail, turning racing into a precise art form."
+        "message": "ties on a hero's scarf that {BOT_NAME} left behind, and a burning sense of justice swells in their chest. Their body feels small but bursting with energy, a dramatic pose comes far too naturally, and they know exactly what they must become—a hero who races to the rescue, no matter how big the opponent."
     },
 
     {
         "name": "Biwa-Hayahide (Uma Musume)",
-        "folder": "UMA_bikop",
+        "folder": "UMA_biwa",
         "message": "finds a biwa string that {BOT_NAME} left behind, and musical precision flows through them. Their movements become rhythmic and calculated, their mind analytical, and they understand what it means to be Hayahide—running with the methodical, intelligent energy of someone who studies every detail, turning racing into a precise art form."
     },
 
@@ -194,13 +182,13 @@ TF_CHARACTERS = [
 
     {
         "name": "Daring-Heart (Uma Musume)",
-        "folder": "UMA_daringt",
-        "message": "Insert messege here."
+        "folder": "UMA_daringh",
+        "message": "picks up a heart-shaped locket that {BOT_NAME} left behind, and their pulse begins to race. Their nerves melt into bold excitement, their smile turns playful and sure, and they understand what it means to follow their heart—running straight at every challenge and never once looking back."
     },
 
     {
         "name": "Daring-Tact (Uma Musume)",
-        "folder": "UMA_daringh",
+        "folder": "UMA_daringt",
         "message": "grabs a bold, daring token that {BOT_NAME} left behind, and fearless energy surges through them. Their courage becomes absolute, their determination unbreakable, and they understand what it means to be daring—running with the unstoppable, bold energy of someone who takes risks, makes bold moves, and never hesitates when victory is on the line."
     },
 
@@ -403,7 +391,7 @@ TF_CHARACTERS = [
     },
 
     {
-        "name": "Love-Only-You (Uma Musume)",
+        "name": "Loves-Only-You (Uma Musume)",
         "folder": "UMA_loves",
         "message": "grabs a heart-shaped charm that {BOT_NAME} left behind, and loving energy fills their heart. Their personality becomes warm and affectionate, their presence comforting, and they suddenly understand what it means to be loved—running with the joy of someone who spreads love with every step."
     },
